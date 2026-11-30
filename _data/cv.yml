@@ -11,12 +11,43 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Head of Interactive Intelligence Team
+      institution: Tencent Inc.
+      year: 2026.09 - Present
+      description:
+        - Leading the development of interaction capabilities for game agents in human-AI collaboration and business scenarios.
+        - Bridging model capabilities, user needs, and product experience to improve agent usability, controllability, and experience consistency in real-world scenarios.
+    - title: Head of Foundation Model Team
+      institution: Tencent Inc.
+      year: 2026.07 - Present
+      description:
+        - Leading the development of game foundation models with cross-game generalization capabilities.
+        - Enhancing model understanding, decision-making, planning, and execution in complex environments through frontier algorithm exploration, novel problem formulations and training methods, and expanded game scenario diversity.
+        - Building unified data, training, evaluation, and inference infrastructure to provide a scalable and transferable general game intelligence foundation for all business lines.
+    - title: Head of Alignment Algorithm Team
+      institution: Tencent Inc.
+      year: 2026.07 - Present
+      description:
+        - Leading the fine-tuning and capability alignment of foundation models for specific game scenarios, delivering production-ready game-specific agents.
+        - Aligning models with business goals and player experience across win rate, human-likeness, entertainment, and stability through reward design, preference alignment, behavior control, and experience optimization.
+        - Iterating continuously with online data feedback to improve model effectiveness and operational value in live game environments.
+    - title: Principal Researcher (T12 Expert)
+      institution: Tencent Inc.
+      year: 2025.05 - Present
+    - title: Head of Large Language Model Team
+      institution: Tencent Inc.
+      year: 2025.04 - 2026.07
+      description:
+        - Leading the research and development of large language model-based agents for interactive environments.
     - title: Head of Intelligent NPC Team
       institution: Tencent Inc.
-      year: Present
+      year: 2022.09 - 2026.07
       description:
-        - Leading the research and development of intelligent game agents.
-        - Exploring RL-based and LLM-based AI agents for various types of games.
+        - Leading the research and development of intelligent game agents using RL-based approaches for various types of games.
+        - Led the team to develop the first commercial game agent based on reinforcement learning, deployed in QQ Speed Mobile.
+        - Led the team to create the first commercial game agent based on self-play reinforcement learning, applied in Naruto Mobile.
+        - "Led the team to build a system for rapid production of multi-agent cooperative and adversarial agents, deployed in the MOBA game League of Legends: Wild Rift."
+        - Led the team to develop an agent production system capable of adapting to 3D environments and supporting various skills such as driving, collecting, and combat, applied in several FPS games.
 
 - title: Publications
   type: time_table

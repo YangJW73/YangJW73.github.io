@@ -18,7 +18,7 @@
       "position": "Head of Intelligent NPC Team",
       "url": "",
       "startDate": "2022-09-02",
-      "endDate": "",
+      "endDate": "2026-07",
       "summary": "Leading the research and development of intelligent game agents using RL-based approaches for various types of games.",
       "highlights": [
         "Led the team to develop the first commercial game agent based on reinforcement learning, deployed in QQ Speed Mobile.",
@@ -32,7 +32,7 @@
       "position": "Head of Large Language Model Team",
       "url": "",
       "startDate": "2025-04-02",
-      "endDate": "",
+      "endDate": "2026-07",
       "summary": "Leading the research and development of large language model-based agents for interactive environments.",
       "highlights": []
     },
@@ -44,6 +44,41 @@
       "endDate": "",
       "summary": "",
       "highlights": []
+    },
+    {
+      "name": "Tencent Inc.",
+      "position": "Head of Foundation Model Team",
+      "url": "",
+      "startDate": "2026-07",
+      "endDate": "",
+      "summary": "Leading the development of game foundation models with cross-game generalization capabilities.",
+      "highlights": [
+        "Enhancing model understanding, decision-making, planning, and execution in complex environments through frontier algorithm exploration, novel problem formulations and training methods, and expanded game scenario diversity.",
+        "Building unified data, training, evaluation, and inference infrastructure to provide a scalable and transferable general game intelligence foundation for all business lines."
+      ]
+    },
+    {
+      "name": "Tencent Inc.",
+      "position": "Head of Alignment Algorithm Team",
+      "url": "",
+      "startDate": "2026-07",
+      "endDate": "",
+      "summary": "Leading the fine-tuning and capability alignment of foundation models for specific game scenarios, delivering production-ready game-specific agents.",
+      "highlights": [
+        "Aligning models with business goals and player experience across win rate, human-likeness, entertainment, and stability through reward design, preference alignment, behavior control, and experience optimization.",
+        "Iterating continuously with online data feedback to improve model effectiveness and operational value in live game environments."
+      ]
+    },
+    {
+      "name": "Tencent Inc.",
+      "position": "Head of Interactive Intelligence Team",
+      "url": "",
+      "startDate": "2026-09",
+      "endDate": "",
+      "summary": "Leading the development of interaction capabilities for game agents in human-AI collaboration and business scenarios.",
+      "highlights": [
+        "Bridging model capabilities, user needs, and product experience to improve agent usability, controllability, and experience consistency in real-world scenarios."
+      ]
     }
   ],
   "education": [
