@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Local preview using the `jekyll` conda env (Ruby 3.3 + ImageMagick).
+# Usage: bin/serve [extra jekyll serve args]
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+CONDA_BASE="${CONDA_BASE:-$HOME/miniconda3}"
+ENV_PREFIX="$CONDA_BASE/envs/jekyll"
+
+if [ ! -x "$ENV_PREFIX/bin/ruby" ]; then
+  echo "conda env 'jekyll' not found at $ENV_PREFIX" >&2
+  exit 1
+fi
+
+# Put the env first: otherwise /usr/bin/{ruby,gem,bundle} (Ruby 2.6) can shadow it.
+export GEM_HOME="$ENV_PREFIX/share/rubygems"
+export PATH="$GEM_HOME/bin:$ENV_PREFIX/bin:$PATH"
+
+bundle check >/dev/null || bundle install
+exec bundle exec jekyll serve --livereload "$@"
